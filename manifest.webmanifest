@@ -1,0 +1,10 @@
+{
+  "name": "Rodalies Nova",
+  "short_name": "RodaliesNova",
+  "description": "App accesible para trenes, metro, FGC y TRAM de Catalunya.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef6ff",
+  "theme_color": "#052c65",
+  "icons": []
+}
