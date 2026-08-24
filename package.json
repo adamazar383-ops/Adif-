@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "build": "node scripts/build.js",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
